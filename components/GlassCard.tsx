@@ -64,7 +64,7 @@ function InteractiveGlassMesh({
 }
 
 export function GlassCard({ number, title, description, accent }: GlassCardProps) {
-  const el = useRef<HTMLDivElement>(null)
+  const el = useRef<HTMLDivElement>(null!)
   const [isHovered, setIsHovered] = useState(false)
 
   return (

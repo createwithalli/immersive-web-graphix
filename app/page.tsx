@@ -27,6 +27,12 @@ const services = [
     description: 'Cinematic scroll-driven stories that guide users through space instead of just down a page.',
     accent: '#38bdf8',
   },
+  {
+    number: '05',
+    title: 'Grand Heist Meme Coin',
+    description: 'The Grand Heist — a full immersive token world: 3D vault reveals, animated mint drops, and a community site built to go viral.',
+    accent: '#f5c542',
+  },
 ]
 
 export default function HomePage() {
@@ -83,7 +89,7 @@ export default function HomePage() {
           </p>
         </div>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 justify-items-center">
           {services.map((item) => (
             <GlassCard key={item.number} {...item} />
           ))}
